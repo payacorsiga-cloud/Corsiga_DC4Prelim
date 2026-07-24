@@ -1,0 +1,18 @@
+import StudentCard from "./StudentCard";
+import Header from "./Header";
+
+function App() {
+  return (
+    <div>
+      
+      <StudentCard
+        name=""
+        age={20}
+        course="BSIT"
+        isRegular={true}
+      />
+    </div>
+  );
+}
+
+export default App;
